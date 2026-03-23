@@ -1,0 +1,9 @@
+{
+  "n_folds": 5,
+  "train_sources": "train,dev",
+  "oof_logloss": 0.012737824740542716,
+  "oof_acc": 0.9981818181818182,
+  "fold_metrics_path": "runs/twoview_kd_cv_20260321_193203_jepa_jepa/fold_metrics.csv",
+  "oof_path": "runs/twoview_kd_cv_20260321_193203_jepa_jepa/oof_predictions.csv",
+  "submission_path": "runs/twoview_kd_cv_20260321_193203_jepa_jepa/submission_twoview_kd_cv.csv"
+}

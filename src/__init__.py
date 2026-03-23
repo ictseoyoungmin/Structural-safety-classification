@@ -1,0 +1,1 @@
+"""Structural stability prediction package."""

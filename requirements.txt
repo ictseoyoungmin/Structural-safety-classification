@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.1.0+cu121
+torchvision==0.16.0+cu121
+pytorch-lightning
+tensorboard
+timm
+transformers>=4.40.0
+albumentations==1.4.24
+opencv-python-headless==4.11.0.86
+numpy<2
+pandas
+scikit-learn
+tqdm

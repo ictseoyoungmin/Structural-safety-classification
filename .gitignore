@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv
+runs/**/checkpoints/
+runs/**/checkpoints/**
+runs/**/checkpoints_*/
+runs/**/checkpoints_*/**
+

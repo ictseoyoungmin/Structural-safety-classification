@@ -1,0 +1,19 @@
+{
+  "models": [
+    {
+      "name": "current",
+      "oof_csv": "runs/twoview_kd_cv_20260321_183205_jepa_only/oof_predictions.csv",
+      "test_csv": "runs/twoview_kd_cv_20260321_183205_jepa_only/submission_twoview_kd_cv.csv",
+      "temperature": 0.4115246832370758,
+      "weight": 1.0,
+      "pre_calibration_logloss": 0.08992450207722315,
+      "post_calibration_logloss": 0.03029861784878737
+    }
+  ],
+  "base_single_model_logloss": 0.08992450207722315,
+  "base_single_model_acc": 0.9918181818181818,
+  "ensemble_oof_logloss": 0.03029861784878735,
+  "ensemble_oof_acc": 0.9918181818181818,
+  "optimized_objective": 0.030298594385385513,
+  "out_csv": "runs/twoview_kd_cv_20260321_183205_jepa_only/submission_twoview_kd_cv_postprocessed.csv"
+}

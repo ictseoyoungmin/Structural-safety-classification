@@ -1,0 +1,19 @@
+{
+  "models": [
+    {
+      "name": "current",
+      "oof_csv": "runs/twoview_kd_cv_20260315_142744/oof_predictions.csv",
+      "test_csv": "runs/twoview_kd_cv_20260315_142744/submission_twoview_kd_cv.csv",
+      "temperature": 0.37670788168907166,
+      "weight": 1.0,
+      "pre_calibration_logloss": 0.06630423795898642,
+      "post_calibration_logloss": 0.013597845328143565
+    }
+  ],
+  "base_single_model_logloss": 0.06630423795898642,
+  "base_single_model_acc": 0.9963636363636363,
+  "ensemble_oof_logloss": 0.01359784532814355,
+  "ensemble_oof_acc": 0.9963636363636363,
+  "optimized_objective": 0.01359403133392334,
+  "out_csv": "runs/twoview_kd_cv_20260315_142744/submission_twoview_kd_cv_postprocessed.csv"
+}
